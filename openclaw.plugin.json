@@ -1,0 +1,25 @@
+{
+  "id": "searxng",
+  "kind": "tool",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "url": {
+        "type": "string",
+        "description": "SearXNG instance URL (default: http://ix-searxng-searxng-1:8080)",
+        "default": "http://ix-searxng-searxng-1:8080"
+      },
+      "category": {
+        "type": "string",
+        "description": "Default search category (general, news, images, etc.)",
+        "default": "general"
+      },
+      "language": {
+        "type": "string",
+        "description": "Language code for search (e.g., en, de, fr)",
+        "default": "en"
+      }
+    }
+  }
+}
